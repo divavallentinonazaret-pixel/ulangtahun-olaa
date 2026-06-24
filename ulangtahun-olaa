@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Olaa Cantikk ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#111;
+color:white;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+url('background.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero-content{
+backdrop-filter:blur(8px);
+background:rgba(255,255,255,.08);
+padding:35px;
+border-radius:25px;
+max-width:700px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+line-height:1.7;
+}
+
+.btn{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+border-radius:50px;
+background:#ff5c8a;
+color:white;
+font-size:1rem;
+cursor:pointer;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+section{
+padding:70px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.title{
+text-align:center;
+font-size:2rem;
+margin-bottom:30px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:15px;
+}
+
+.card img{
+width:100%;
+border-radius:15px;
+}
+
+.card p{
+padding:15px 5px;
+line-height:1.8;
+}
+
+.love-letter{
+background:rgba(255,255,255,.08);
+padding:30px;
+border-radius:25px;
+line-height:2;
+text-align:center;
+}
+
+.facts{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+margin-top:20px;
+}
+
+.fact{
+background:rgba(255,255,255,.08);
+padding:20px;
+border-radius:18px;
+text-align:center;
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+font-size:1.2rem;
+}
+
+.heart{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear forwards;
+pointer-events:none;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<div class="hero-content">
+<h1>🎂 Happy Birthday<br>Olaa Cantikk ❤️</h1>
+
+<p>
+Hari ini adalah hari spesial karena dunia pernah menghadirkan seseorang yang sangat berarti bagiku.
+Terima kasih sudah hadir dan membuat hari-hariku lebih berwarna.
+</p>
+
+<button class="btn" onclick="document.getElementById('surat').scrollIntoView({behavior:'smooth'})">
+Buka Surat Cinta 💌
+</button>
+
+</div>
+</div>
+
+<section>
+<h2 class="title">📸 Kita Lucu Banget Ya 😆</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="foto1.jpg">
+<p>
+Dari foto random sampai momen sederhana,
+semuanya terasa lebih spesial karena ada kamu.
+❤️
+</p>
+</div>
+
+<div class="card">
+<img src="foto2.jpg">
+<p>
+Kalau dari kecil kita udah ketemu...
+kayaknya aku tetap bakal milih kamu.
+Tapi kamu mungkin tetap milih mie sama milung dulu. 🍜🤣
+</p>
+</div>
+
+</div>
+</section>
+
+<section id="surat">
+<h2 class="title">💌 Surat Untuk Olaa Cantikk</h2>
+
+<div class="love-letter">
+
+<p>
+Hai Olaa Cantikk ❤️
+</p>
+
+<br>
+
+<p>
+Selamat ulang tahun yaa.
+Semoga di umur yang baru ini semua hal baik datang menghampiri kamu.
+Semoga kesehatan, kebahagiaan, rezeki, dan semua impianmu berjalan dengan lancar.
+</p>
+
+<br>
+
+<p>
+Terima kasih karena sudah hadir dalam hidupku.
+Terima kasih untuk semua tawa, cerita, perhatian, dan kenangan yang sudah kita buat bersama.
+</p>
+
+<br>
+
+<p>
+Aku bersyukur bisa mengenal kamu dan menjadi bagian dari perjalanan hidupmu.
+Semoga senyum kamu selalu ada setiap hari karena senyum itu salah satu hal favoritku.
+</p>
+
+<br>
+
+<p>
+Dan semoga stok mie serta milung favoritmu tidak pernah habis. 🍜❤️
+</p>
+
+<br>
+
+<p>
+Tetap jadi Olaa Cantikk yang aku kenal ya.
+Karena bagiku kamu sudah lebih dari cukup.
+❤️
+</p>
+
+</div>
+</section>
+
+<section>
+<h2 class="title">🤭 Fakta Tentang Olaa</h2>
+
+<div class="facts">
+
+<div class="fact">
+🍜<br><br>
+Pecinta mie sejati
+</div>
+
+<div class="fact">
+🌯<br><br>
+Milung adalah cinta kedua
+</div>
+
+<div class="fact">
+😆<br><br>
+Ahli bikin kangen
+</div>
+
+<div class="fact">
+❤️<br><br>
+Cewek paling spesial
+</div>
+
+</div>
+</section>
+
+<footer>
+
+<h1>🎉 Selamat Ulang Tahun 🎉</h1>
+
+<br>
+
+<h2>Olaa Cantikk ❤️</h2>
+
+<br>
+
+<p>
+Semoga tahun ini dipenuhi kebahagiaan,
+cinta,
+mie,
+dan milung tanpa batas 🍜✨
+</p>
+
+</footer>
+
+<script>
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
